@@ -33,6 +33,8 @@ By default SQLite uses a *rollback journal*. A connection that is still reading 
 | WAL, wait 10 s, read and write in one `BEGIN` | **about 230** | about 10 of 240 |
 | **WAL, wait 10 s, `BEGIN IMMEDIATE`** | **0** | **240 of 240** |
 
+![Output of one run](output.png)
+
 ### The row that surprises people
 
 WAL and a long wait are the usual advice, and row 4 has both. It still fails almost every time, and it fails **at once** without waiting.
