@@ -10,6 +10,8 @@ python lab.py
 
 The lab starts a small identity provider on your own computer. It breaks the login in one way, shows the error, applies the fix and tries again.
 
+![First part of the lab output](output.png)
+
 ## The case behind it: a login that worked, then timed out
 
 A customer's desktop driver signed in through a cloud identity provider. The browser login succeeded, but the driver waited and then reported a **connection timeout**. The firewall had been checked and was fine.
