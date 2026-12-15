@@ -1,0 +1,8 @@
+out/
+*.key
+*.pfx
+*.p12
+*.class
+__pycache__/
+.venv/
+.handoff/
