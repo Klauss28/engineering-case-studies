@@ -30,7 +30,7 @@ Fixed:   driver -> browser login -> provider -> driver's address -> token -> exc
 
 **Fix:** two applications, one for OpenID Connect and one for SAML, with the first allowed to request tokens for the second, and opaque access tokens.
 **Until then:** a password-based sign-in kept the customer working.
-**Result:** I tested the two-application setup and proposed it. The developers shipped it in a driver update with a corrected guide, and I verified that build.
+**Result:** I tested the two-application setup and proposed it. It shipped in a driver update with a corrected guide, and I verified the build.
 
 ## Symptom guide
 

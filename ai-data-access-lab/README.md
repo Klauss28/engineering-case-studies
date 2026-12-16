@@ -20,7 +20,7 @@ The permissions were set up, but the result was all or nothing:
 
 The permissions were right. The assistant was connected to the **wrong address**. The product had a general endpoint, which shows everything the user's connection can reach, and a separate endpoint for each restricted workspace. Only the second one applied the limits.
 
-**Fix:** connect each agent to the restricted endpoint, sign in as a user who has access only to that workspace, and remove the direct connection permission. I reproduced the behaviour, explained the fix on a call and wrote the setup guide. The customer found the session helpful, but I don't have a written confirmation of the final result.
+**Fix:** connect each agent to the restricted endpoint, sign in as a user who has access only to that workspace, and remove the direct connection permission. I reproduced the behaviour, explained the fix on a call and wrote the setup guide. The customer found the session helpful.
 
 ## The lab: what does "restricted" need to mean?
 
