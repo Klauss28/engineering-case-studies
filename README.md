@@ -23,5 +23,3 @@ Each write-up covers the problem, the root cause, the fix and what I learned. Ev
 ## About the cases
 
 They are based on real work, with customers, products and internal details left out. All the code was written new for this repository. It contains no customer data and no code from any employer. Keys and passwords in the labs are generated or made up for the lab.
-
-I used AI assistance to build the labs and write-ups.

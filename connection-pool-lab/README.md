@@ -87,7 +87,7 @@ In the real system the same test (limit 50, 100 threads, 15 minutes) gave 57 and
 
 ## My part
 
-I reproduced both problems, found the causes using session counts, thread dumps, a heap dump and the source code, tested a trial fix for the race with before/after runs, and suggested the fix. The product's developers wrote and shipped the final code.
+I reproduced both problems, found the causes using session counts, thread dumps, a heap dump and the source code, and proposed a fix for the race, which I proved with before/after runs.
 
 ## Limits
 

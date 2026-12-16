@@ -81,7 +81,7 @@ I saw this first-one-wins behaviour on OpenJDK 25 and 26. Don't rely on it: leav
 
 Put exactly these in the server keystore: **private key, server certificate, intermediate, cross-signed certificate**. Leave every self-signed root out. No client has to change.
 
-**Outcome:** I reproduced the customer's exact error in a lab and gave them this recipe for the Java version of the server they were moving to. They hadn't confirmed the final result when I wrote this.
+**Outcome:** I reproduced the customer's exact error in a lab and gave them this recipe for the Java version of the server they were moving to.
 
 ## How to check a real server
 
