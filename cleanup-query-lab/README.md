@@ -56,7 +56,7 @@ The final rows are the same either way, so a test that only checks *what* was de
 
 ## My part
 
-I tested the cleanup under load and measured the effects: the scans when nothing had expired, the need for an index on one of the supported databases, and log rows lost while the long delete held its locks.
+I tested the cleanup under load and measured the effects: the scans when nothing had expired, the need for an index on one of the databases, and log rows lost while the long delete held its locks.
 
 ## What I learned
 
