@@ -1,6 +1,6 @@
 # "The server has all the certificates", but Java still rejects it
 
-**Type:** TLS / PKI troubleshooting. **Based on:** a real support case, anonymized and rebuilt from scratch.
+**Type:** TLS / PKI troubleshooting. **Based on:** a real case, anonymized and rebuilt from scratch.
 **Run it:** needs OpenSSL, Bash and JDK 17+. No accounts and no internet.
 
 ```bash
@@ -10,7 +10,7 @@ java ChainLab.java      # starts a TLS server with each one and connects with a 
 
 ## The problem
 
-A company renewed the TLS certificate on an API server, and its Java clients stopped connecting:
+A company renewed the TLS certificate on an HTTPS server, and its Java clients stopped connecting:
 
 ```
 SunCertPathBuilderException: unable to find valid certification path to requested target

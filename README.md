@@ -1,6 +1,6 @@
-# Support engineering case studies
+# Engineering case studies
 
-Six problems from my work as a support and escalation engineer. Each one is rebuilt as a small lab that you can run, break and fix.
+Six problems from my work as an escalation engineer. Each one is rebuilt as a small lab that you can run, break and fix.
 
 ## Main case studies
 

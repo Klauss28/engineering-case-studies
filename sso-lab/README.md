@@ -1,6 +1,6 @@
 # Single sign-on: eight ways it breaks, and how to tell them apart
 
-**Type:** identity / OpenID Connect troubleshooting. **Based on:** real support cases, anonymized and rebuilt from scratch.
+**Type:** identity / OpenID Connect troubleshooting. **Based on:** real cases, anonymized and rebuilt from scratch.
 **Run it:** needs Python 3.11+ and one library. No accounts and no internet after the install.
 
 ```bash
